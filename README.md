@@ -1,6 +1,6 @@
 # D-lightOrange — Product Promotion Landing Page
 
-🌐 **Live Demo / Website:** [https://qmmalif.github.io/D-lightOrange/](https://dlightorange.github.io/D-lightOrange/)
+🌐 **Live Demo / Website:** [https://dlightorange.github.io/D-lightOrange/](https://dlightorange.github.io/D-lightOrange/)
 
 Website *landing page* promosi produk berbasis web statis responsif yang dirancang untuk memperkenalkan dan memasarkan produk minuman jus jeruk kemasan (**D-lightOrange**) secara visual dan interaktif kepada calon konsumen.
 
