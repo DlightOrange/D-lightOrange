@@ -40,7 +40,7 @@ git clone https://github.com/DlightOrange/D-lightOrange.git
 
 Masuk ke direktori proyek:
 ```text
-cd Photoporto
+cd D-lightOrange
 ```
 
 Buka file index.html langsung di browser, atau jalankan menggunakan local development server (seperti ekstensi Live Server di VS Code atau Python HTTP server):
