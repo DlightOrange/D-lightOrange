@@ -2,7 +2,8 @@
 
 🌐 **Live Demo / Website:** [https://dlightorange.github.io/D-lightOrange/](https://dlightorange.github.io/D-lightOrange/)
 
-Website *landing page* promosi produk berbasis web statis responsif yang dirancang untuk memperkenalkan dan memasarkan produk minuman jus jeruk kemasan (**D-lightOrange**) secara visual dan interaktif kepada calon konsumen.
+## 📖 Deskripsi Proyek (Project Description)
+**D-lightOrange** adalah website *landing page* promosi produk berbasis web statis responsif yang dirancang untuk memperkenalkan dan memasarkan produk minuman jus jeruk kemasan secara visual dan interaktif. Website ini menyajikan informasi keunggulan produk, galeri *mockup* kemasan botol, ulasan pelanggan, serta tombol aksi pemesanan langsung (*Call-to-Action*) dalam satu alur halaman yang ringkas.
 
 ## 📌 Masalah (Problem)
 Produk minuman kemasan baru membutuhkan media promosi digital yang menarik, mudah diakses melalui berbagai perangkat (*mobile* maupun *desktop*), serta mampu menampilkan informasi keunggulan produk, variasi kemasan, testimoni, dan akses pemesanan langsung tanpa proses yang rumit bagi calon pelanggan.
