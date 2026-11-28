@@ -43,7 +43,7 @@ Masuk ke direktori proyek:
 cd D-lightOrange
 ```
 
-Buka file index.html langsung di browser, atau jalankan menggunakan local development server (seperti ekstensi Live Server di VS Code atau Python HTTP server):
+Buka file index.html langsung di browser, atau jalankan menggunakan local development server (seperti ekstensi Live Server di VS Code, Lerd, Herd, XAMPP, atau Python HTTP server):
 ```text
 python3 -m http.server 8000
 ```
